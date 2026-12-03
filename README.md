@@ -2,7 +2,7 @@
 
 ### Cybersecurity Professional | Cloud Security | IAM | Security Operations | GRC & Cyber Risk
 
-I am a cybersecurity professional transitioning from **13+ years of experience in banking and financial services** into cybersecurity. My background includes operational risk, internal controls, AML/CFT, compliance, fraud prevention, and financial operations.
+I am a cybersecurity professional transitioning from **15+ years of experience in banking and financial services** into cybersecurity. My background includes operational risk, internal controls, AML/CFT, compliance, fraud prevention, and financial operations.
 
 I combine this foundation in risk management and controls with cybersecurity training, industry certifications, and hands-on projects. My goal is to help organisations strengthen security, manage cyber risk, protect data, and improve access controls.
 
